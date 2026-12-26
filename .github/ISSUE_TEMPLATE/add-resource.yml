@@ -1,0 +1,41 @@
+name: Add a resource
+description: Suggest a tool, library, API, or resource for Arabic developers
+title: "[Resource]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Official website or repository
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: RTL & CSS, Arabic text, Laravel, Next.js, Egypt APIs, Gulf APIs, Community...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong here?
+      description: Who is it for? Arab developers are the primary audience; global contributors are welcome. Note Arabic/RTL support, region, pricing, and maintenance.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked it is not already listed
+          required: true
+        - label: The link is official and working
+          required: true
