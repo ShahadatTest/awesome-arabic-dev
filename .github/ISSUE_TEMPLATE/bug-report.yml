@@ -1,0 +1,18 @@
+name: Report a problem
+description: Broken link, outdated entry, or incorrect information
+title: "[Problem]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry or section
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong?
+      description: Include the broken URL or evidence and a suggested fix or replacement.
+    validations:
+      required: true
