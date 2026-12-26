@@ -6,6 +6,8 @@
 
 **Contributing is one line.** Add a resource, open a PR, get merged. / **المساهمة سطر واحد:** ضيف مورد وافتح PR.
 
+Contributors from anywhere in the world are welcome. The one condition: every listed resource must serve **Arabic-speaking developers** or Arabic-first software.
+
 ## Contents
 
 - [RTL & Bidi](#rtl--bidi)
