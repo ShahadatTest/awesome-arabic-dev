@@ -20,6 +20,7 @@ Contributors from anywhere in the world are welcome. The one condition: every li
 - [Data, NLP & AI](#data-nlp--ai)
 - [Communities & Learning](#communities--learning)
 - [Related Lists](#related-lists)
+- [Contributing](#contributing)
 
 ## RTL & Bidi
 
@@ -131,7 +132,13 @@ Contributors from anywhere in the world are welcome. The one condition: every li
 
 ## Contributing
 
-One line is enough. Before opening a PR, run `node scripts/validate.mjs` — it checks the table of contents against the headings, requires an https link in every table row, and rejects duplicate entries within a section (no dependencies, Node 20+). See [CONTRIBUTING.md](CONTRIBUTING.md). / سطر واحد يكفي، شوف [CONTRIBUTING.md](CONTRIBUTING.md).
+### How to contribute a resource
+
+1. Choose a maintained resource that serves Arabic-speaking developers or Arabic-first software. Use its official HTTPS link and check whether it is already listed.
+2. Fork the repository and add one row to the relevant table in `README.md`. Follow the existing columns and write a one-line factual description in Arabic or English. Place the row alphabetically by resource name when practical.
+3. Run `node scripts/validate.mjs` with Node.js 20 or later. Open one PR per resource and title it `Add <Name> to <Category>`.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the row format and full guidelines. / شوف [دليل المساهمة](CONTRIBUTING.md) لتنسيق السطر والقواعد.
 
 ## License
 
