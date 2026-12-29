@@ -6,7 +6,7 @@ English | [العربية](README.ar.md)
 >
 > قائمة منتقاة بأدوات ومكتبات وخطوط وواجهات برمجية ومجتمعات لبناء برمجيات عربية أولًا — اتجاه RTL، معالجة النص العربي، Laravel وNext.js، وتكاملات مصر والسعودية والخليج.
 
-**Contributing is one line.** Add a resource, open a PR, get merged. / **المساهمة سطر واحد:** ضيف مورد وافتح PR.
+**Scope:** This is a narrow, curated list for Arabic-first software development — RTL/bidi, Arabic text, and Egypt/Saudi/Gulf developer integrations. It is not a general directory of Arabic websites, content, or services. Entries must meet the strict quality criteria in [CONTRIBUTING.md](CONTRIBUTING.md#entry-quality-criteria): live, maintained, directly relevant to Arabic-speaking developers, and demonstrably useful.
 
 Contributors from anywhere in the world are welcome. The one condition: every listed resource must serve **Arabic-speaking developers** or Arabic-first software.
 
@@ -150,3 +150,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the row format and full guidelines. /
 ## License
 
 [MIT](LICENSE) — the list itself; each resource keeps its own license.
+
+## Entry quality criteria
+
+Every entry must be live and reachable, actively maintained, directly relevant to Arabic-speaking developers or Arabic-first software, and useful enough to recommend over alternatives. Dead, abandoned, paywalled-only, purely promotional, or tangential resources are removed or rejected. See [CONTRIBUTING.md](CONTRIBUTING.md#entry-quality-criteria) for the full bar.
