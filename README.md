@@ -41,6 +41,11 @@ Contributors from anywhere in the world are welcome. The one condition: every li
 | [arabic-helpers](https://github.com/mohmad-dev/arabic-helpers) | Egyptian mobiles, Arabic-Indic digits, slugs, search normalization, EGP formatting, pluralization | PHP |
 | [arabic-helpers-js](https://www.npmjs.com/package/@mohmad-dev/arabic-helpers-js) | Same helpers for JavaScript/TypeScript, incl. Gulf mobile numbers | TypeScript |
 | [egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) | Parse and validate Egyptian national IDs: birth date, governorate, gender, age | TypeScript |
+| [@mohmad-dev/arabic-kit](https://www.npmjs.com/package/@mohmad-dev/arabic-kit) | One install for the Arabic/Egyptian stack: IDs, phones, slugs, money, tafqeet (subpath imports) | TypeScript |
+| [@mohmad-dev/arabic-slug-js](https://www.npmjs.com/package/@mohmad-dev/arabic-slug-js) | Arabic/mixed text to URL-safe slugs with transliteration | TypeScript |
+| [@mohmad-dev/eg-phone-js](https://www.npmjs.com/package/@mohmad-dev/eg-phone-js) | Egyptian mobile validation, E.164 formatting, operator detection, masking | TypeScript |
+| [@mohmad-dev/arabic-money-js](https://www.npmjs.com/package/@mohmad-dev/arabic-money-js) | Arabic money formatting/parsing, exact integer minor units, 8 currencies | TypeScript |
+| [@mohmad-dev/arabic-amount-words-js](https://www.npmjs.com/package/@mohmad-dev/arabic-amount-words-js) | Tafqeet: amounts in Arabic words for invoices/cheques | TypeScript |
 | [arabify-js](https://github.com/mohmad-dev/arabify-js) | Arabic text utilities for JS | JavaScript |
 | [arabic-slugify-cli](https://github.com/mohmad-dev/arabic-slugify-cli) | CLI for Arabic URL slugs | JavaScript |
 | [PyArabic](https://pypi.org/project/PyArabic/) | Basic Arabic text manipulation | Python |
