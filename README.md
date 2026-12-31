@@ -51,6 +51,7 @@ Contributors from anywhere in the world are welcome. The one condition: every li
 | [HijriDate](https://github.com/dralshehri/hijridate) | Umm al-Qura Hijri–Gregorian date conversion and Arabic date formatting | Python |
 | [PyArabic](https://pypi.org/project/PyArabic/) | Basic Arabic text manipulation | Python |
 | [Mishkal](https://tahadz.com/mishkal) | Arabic text vocalization / diacritization | Web |
+| [Snowball Arabic stemmer](https://snowballstem.org/algorithms/arabic/stemmer.html) | Reduces Arabic word forms to shared stems for search indexing | Python, C, Java |
 | [ar-php-laravel](https://github.com/still-code/ar-php-laravel) | Ar-PHP wrapper for Laravel: numbers to words, transliteration, sentiment | PHP |
 
 ## Laravel & PHP
